@@ -24,7 +24,7 @@ git push -u origin main
 ```
 
 Then on GitHub: **Settings → Pages → Build and deployment → Source: `Deploy from a branch` → `main` / `/ (root)`**.
-Your permanent employer link will be: **`https://lovish2004.github.io/`** (or connect the repo to **Vercel** / **Cloudflare Pages** for a `.vercel.app` / `.pages.dev` URL).
+Your permanent employer link will be: **`https://lovish2004.github.io/`**.
 
 ---
 
