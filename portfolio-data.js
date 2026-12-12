@@ -34,12 +34,12 @@ window.PORTFOLIO_DATA = {
       },
       {
         name: "LinkedIn",
-        url: "https://linkedin.com/in/lovish-chaudhary",
+        url: "www.linkedin.com/in/lovish-chaudhary-056300216",
         icon: "linkedin"
       },
       {
         name: "Email",
-        url: "mail to:clovish2004@gmail.com",
+        url: "mailto:clovish2004@gmail.com",
         icon: "mail"
       },
       {
