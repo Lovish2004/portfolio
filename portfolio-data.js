@@ -39,12 +39,12 @@ window.PORTFOLIO_DATA = {
       },
       {
         name: "Email",
-        url: "mailto:clovish2004@gmail.com",
+        url: "mail to:clovish2004@gmail.com",
         icon: "mail"
       },
       {
         name: "Phone",
-        url: "tel:+917838136701",
+        url: "tel:+91 7838136701",
         icon: "phone"
       }
     ],
