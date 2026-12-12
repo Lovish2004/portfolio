@@ -11,7 +11,7 @@ A static, zero-build portfolio built for **Software Engineering** and **AI/ML** 
 
 ## How to Publish One Permanent Link for Employers
 
-Push this folder to a GitHub repository (e.g., `Lovish2004.github.io` for `https://lovish2004.github.io/`, or `portfolio` for `https://lovish2004.github.io/portfolio/`):
+Push this folder to a GitHub repository named **`portfolio`** (for `https://lovish2004.github.io/portfolio/`):
 
 ```powershell
 cd C:\Users\advdell\.gemini\antigravity\scratch\lovish-portfolio
@@ -19,12 +19,12 @@ git init
 git add .
 git commit -m "Initial portfolio release"
 git branch -M main
-git remote add origin https://github.com/Lovish2004/Lovish2004.github.io.git
+git remote add origin https://github.com/Lovish2004/portfolio.git
 git push -u origin main
 ```
 
 Then on GitHub: **Settings → Pages → Build and deployment → Source: `Deploy from a branch` → `main` / `/ (root)`**.
-Your permanent employer link will be: **`https://lovish2004.github.io/`**.
+Your permanent employer link will be: **`https://lovish2004.github.io/portfolio/`**.
 
 ---
 
