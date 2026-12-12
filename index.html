@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lovish Chaudhary — Software &amp; AI Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Lovish Chaudhary — Final-year ECE student focused on Software Development, AI/ML Engineering (RAG, LangChain), and Systems Programming (C++, Python, Node.js)."
+  />
+  <meta property="og:title" content="Lovish Chaudhary — Software &amp; AI Engineer" />
+  <meta
+    property="og:description"
+    content="Software &amp; AI Engineering portfolio featuring internships at Neocambrian AI &amp; Svalync.AI, FocusFlow workspace, and a C++ Redis-compatible server."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1c1c22" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c1c22'/%3E%3Ctext x='6' y='22' font-family='monospace' font-weight='700' font-size='16' fill='%23ffffff'%3EL%3C/text%3E%3Ccircle cx='23' cy='20' r='3' fill='%2300ff99'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Lovish Chaudhary Home">
+        <span id="brandNameText">Lovish</span><span class="accent-dot">.</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#focus" class="nav-link" data-section="focus">Focus</a>
+        <a href="#resume" class="nav-link" data-section="resume">Resume</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <a href="#contact" class="btn-pill-accent nav-cta" id="headerCtaBtn">Hire me</a>
+      </nav>
+
+      <!-- Mobile Menu Trigger -->
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuOpenBtn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="8" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Drawer -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <button type="button" class="drawer-close-btn" id="mobileMenuCloseBtn" aria-label="Close navigation menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div class="drawer-brand">
+      <span id="drawerBrandName">Lovish</span><span class="accent-dot">.</span>
+    </div>
+    <nav class="drawer-links">
+      <a href="#home" class="drawer-link active" data-section="home">Home</a>
+      <a href="#focus" class="drawer-link" data-section="focus">Focus</a>
+      <a href="#resume" class="drawer-link" data-section="resume">Resume</a>
+      <a href="#projects" class="drawer-link" data-section="projects">Projects</a>
+      <a href="#contact" class="drawer-link" data-section="contact">Contact</a>
+      <a href="#contact" class="btn-pill-accent drawer-cta">Hire me</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Hero Left Column -->
+          <div class="hero-content">
+            <div class="availability-badge" id="availabilityBadge">
+              <span class="pulse-dot"></span>
+              <span id="availabilityText">Open to SWE &amp; AI Roles (2027 Grad)</span>
+            </div>
+
+            <span class="hero-role" id="heroRole">Software &amp; AI Engineer</span>
+
+            <h1 class="hero-title">
+              <span id="heroGreeting">Hello I'm</span>
+              <span class="accent-text block" id="heroName">Lovish Chaudhary</span>
+            </h1>
+
+            <p class="hero-bio" id="heroBio"></p>
+
+            <div class="hero-actions">
+              <button type="button" class="btn-outline-accent btn-cv" id="downloadCvBtn">
+                <span id="cvBtnLabel">DOWNLOAD CV</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+              </button>
+
+              <div class="social-links" id="heroSocials" aria-label="Social and contact links"></div>
+            </div>
+          </div>
+
+          <!-- Hero Right Column: Animated SVG Ring + Portrait/Monogram -->
+          <div class="hero-visual">
+            <div class="orbit-wrapper" id="heroVisualWrapper">
+              <svg class="orbit-ring" viewBox="0 0 506 506" fill="none" aria-hidden="true">
+                <circle
+                  class="orbit-circle"
+                  cx="253"
+                  cy="253"
+                  r="246"
+                  stroke="#00ff99"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+
+              <div class="avatar-core" id="avatarCore">
+                <!-- Populated dynamically: profile photo if avatarUrl is set, else developer monogram emblem -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom 4-Column Stats Bar -->
+        <div class="stats-bar" id="heroStats" aria-label="Career highlights"></div>
+      </div>
+    </section>
+
+    <!-- ==================== FOCUS AREAS SECTION ==================== -->
+    <section id="focus" class="section-block">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <p class="section-eyebrow">What I Build</p>
+            <h2 class="section-title">Engineering Focus</h2>
+          </div>
+          <p class="section-subtitle">
+            Combining systems-level fundamentals with applied AI pipelines and clean full-stack execution.
+          </p>
+        </div>
+
+        <div class="focus-grid" id="focusGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME SECTION (TABBED) ==================== -->
+    <section id="resume" class="section-block">
+      <div class="container">
+        <div class="resume-layout">
+          <!-- Left Sidebar -->
+          <div class="resume-sidebar">
+            <p class="section-eyebrow">Credentials</p>
+            <h2 class="section-title">Why hire me?</h2>
+            <p class="resume-lead">
+              Production RAG &amp; robotics internship experience paired with strong CS core fundamentals in C++, Python, and backend engineering.
+            </p>
+
+            <div class="resume-tabs" role="tablist" aria-label="Resume sections">
+              <button type="button" class="resume-tab active" role="tab" aria-selected="true" data-tab="experience">
+                Experience
+              </button>
+              <button type="button" class="resume-tab" role="tab" aria-selected="false" data-tab="education">
+                Education
+              </button>
+              <button type="button" class="resume-tab" role="tab" aria-selected="false" data-tab="skills">
+                Skills
+              </button>
+              <button type="button" class="resume-tab" role="tab" aria-selected="false" data-tab="about">
+                About me
+              </button>
+            </div>
+
+            <button type="button" class="btn-subtle-full" id="openPrintableResumeBtn">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View / Print 1-Page CV</span>
+            </button>
+          </div>
+
+          <!-- Right Content Panel -->
+          <div class="resume-panel" id="resumePanel" role="tabpanel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS / WORK SECTION ==================== -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="project-switcher" id="projectSwitcher" role="tablist" aria-label="Select project"></div>
+        </div>
+
+        <div class="project-showcase" id="projectShowcase">
+          <!-- Left: Project Metadata & Details -->
+          <div class="project-info" id="projectInfo"></div>
+
+          <!-- Right: Interactive Preview + Slide Controls -->
+          <div class="project-stage">
+            <div class="project-preview-frame" id="projectPreviewFrame"></div>
+
+            <div class="project-nav-bar">
+              <span class="project-counter" id="projectCounter">01 / 02</span>
+              <div class="project-arrows">
+                <button type="button" class="square-accent-btn" id="prevProjectBtn" aria-label="Previous project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </button>
+                <button type="button" class="square-accent-btn" id="nextProjectBtn" aria-label="Next project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section-block contact-section">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Left Form Card -->
+          <div class="contact-card">
+            <h2 class="contact-heading" id="contactHeading">Let's build something impactful</h2>
+            <p class="contact-sub" id="contactSubheading"></p>
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-grid-2">
+                <input type="text" id="contactFirstName" class="field-input" placeholder="First Name" required />
+                <input type="text" id="contactLastName" class="field-input" placeholder="Last Name" />
+                <input type="email" id="contactEmailInput" class="field-input" placeholder="Email Address" required />
+                <input type="text" id="contactCompany" class="field-input" placeholder="Company / Role (optional)" />
+              </div>
+
+              <select id="contactTopic" class="field-input field-select" aria-label="Inquiry topic">
+                <option value="Software Development Role">Software Development Role / Internship</option>
+                <option value="AI / ML Engineering Role">AI / ML Engineering Role</option>
+                <option value="Systems / Robotics Role">Systems / Robotics / Embedded Role</option>
+                <option value="Project Collaboration">Project Collaboration / Other</option>
+              </select>
+
+              <textarea
+                id="contactMessage"
+                class="field-input field-textarea"
+                placeholder="Share role details, interview link, or message..."
+                required
+              ></textarea>
+
+              <div class="contact-form-actions">
+                <button type="submit" class="btn-pill-accent">Send via Email</button>
+                <button type="button" class="btn-outline-muted" id="copyEmailBtn">Copy Email Address</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Direct Info Stack -->
+          <div class="contact-details" id="contactDetails"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; <span id="footerYear">2026</span> <span id="footerName">Lovish Chaudhary</span>. Built for fast employer review.
+      </p>
+      <div class="footer-links">
+        <a href="#home">Top</a>
+        <a href="#resume">Resume</a>
+        <a href="#projects">Projects</a>
+        <button type="button" class="footer-edit-link" id="openEditorTrigger" title="Edit portfolio content (or open with ?edit=1)">
+          Edit Content
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRINTABLE ATS RESUME MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="cv-modal-shell">
+      <div class="cv-modal-toolbar no-print">
+        <span id="cvModalTitle" class="cv-toolbar-title">ATS-Friendly Resume Preview</span>
+        <div class="cv-toolbar-actions">
+          <button type="button" class="btn-pill-accent" id="printCvBtn">Print / Save as PDF</button>
+          <button type="button" class="modal-close-btn" id="closeCvModalBtn" aria-label="Close resume preview">&times;</button>
+        </div>
+      </div>
+      <div class="cv-paper" id="cvPaper"></div>
+    </div>
+  </div>
+
+  <!-- ==================== VISUAL CONTENT EDITOR DRAWER (?edit=1) ==================== -->
+  <div class="modal-backdrop hidden" id="editorModal" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
+    <div class="editor-shell">
+      <div class="editor-header">
+        <div>
+          <h3 id="editorTitle" class="editor-title">Portfolio Content Editor</h3>
+          <p class="editor-subtitle">
+            Edit any field below to preview live, then export <code>portfolio-data.js</code> and replace it in your repo — your URL never changes.
+          </p>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeEditorBtn" aria-label="Close editor">&times;</button>
+      </div>
+
+      <div class="editor-body">
+        <div class="editor-group">
+          <label for="edRole">Headline Role</label>
+          <input type="text" id="edRole" class="field-input" />
+        </div>
+        <div class="editor-group">
+          <label for="edAvailability">Availability Badge</label>
+          <input type="text" id="edAvailability" class="field-input" />
+        </div>
+        <div class="editor-group">
+          <label for="edBio">Hero Summary</label>
+          <textarea id="edBio" class="field-input" rows="3"></textarea>
+        </div>
+        <div class="editor-group">
+          <label for="edResumePdf">Resume PDF Path (optional, e.g. ./assets/resume.pdf)</label>
+          <input type="text" id="edResumePdf" class="field-input" />
+        </div>
+        <div class="editor-group">
+          <label for="edAvatarUrl">Avatar Photo Path (optional, e.g. ./assets/avatar.jpg)</label>
+          <input type="text" id="edAvatarUrl" class="field-input" />
+        </div>
+        <div class="editor-group">
+          <label for="edJson">Full Structured Data (Projects, Experience, Skills, Education JSON)</label>
+          <textarea id="edJson" class="field-input editor-json" rows="14" spellcheck="false"></textarea>
+        </div>
+      </div>
+
+      <div class="editor-footer">
+        <button type="button" class="btn-outline-muted" id="applyEditorPreviewBtn">Apply Live Preview</button>
+        <button type="button" class="btn-pill-accent" id="exportDataJsBtn">Download portfolio-data.js</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="portfolio-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
