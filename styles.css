@@ -31,6 +31,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  overflow-x: clip;
 }
 
 body {
@@ -40,7 +41,7 @@ body {
   font-family: var(--font-mono);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {
@@ -921,9 +922,14 @@ textarea {
   font-weight: 700;
 }
 
+.project-info,
+.project-stage {
+  min-width: 0;
+}
+
 .project-showcase {
   display: grid;
-  grid-template-columns: 1fr 1.05fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
   gap: 44px;
   align-items: start;
 }
@@ -1025,16 +1031,32 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
   padding: 10px 16px;
   background: #17171c;
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
   font-size: 0.78rem;
   color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.preview-topbar > span {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.preview-topbar > a {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .traffic-dots {
   display: flex;
   gap: 6px;
+  flex-shrink: 0;
 }
 
 .traffic-dots span {
@@ -1050,15 +1072,20 @@ textarea {
 
 .preview-iframe-wrap {
   flex: 1;
+  min-height: 0;
+  overflow: hidden;
   position: relative;
   background: #0f1016;
 }
 
 .preview-iframe {
-  width: 125%;
-  height: 125%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 166.67%;
+  height: 166.67%;
   border: none;
-  transform: scale(0.8);
+  transform: scale(0.6);
   transform-origin: top left;
 }
 
@@ -1521,7 +1548,7 @@ textarea {
   .hero-grid,
   .project-showcase,
   .contact-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-visual {
