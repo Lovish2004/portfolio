@@ -20,7 +20,7 @@ Live site: **https://lovish2004.github.io/portfolio/**
 
 1. **Direct file edit:** Open `portfolio-data.js` (even directly inside GitHub.com in your browser!) and update any internship, project, skill, CGPA, or bio text, then commit to `main`.
 2. **Visual browser editor:** Open your site with `?edit=1` (or press `Ctrl+Shift+E`), edit fields visually, click **Download `portfolio-data.js`**, and replace `portfolio-data.js` in your repo.
-3. **Resume PDF:** replace `assets/Lovish_Chaudhary_Resume.pdf` (keep the same file name) and the `DOWNLOAD CV` button serves the new file.
+3. **Resume PDF:** replace `Lovish_Chaudhary_Resume.pdf` (repo root) (keep the same file name) and the `DOWNLOAD CV` button serves the new file.
 4. **Optional photo:** drop it at `assets/avatar.jpg` and set `avatarUrl: "./assets/avatar.jpg"` in `portfolio-data.js`.
 
 Your live URL stays **identical** every time you push an update.

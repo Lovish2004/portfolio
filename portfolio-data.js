@@ -14,7 +14,7 @@ window.PORTFOLIO_DATA = {
     pageTitle: "Lovish Chaudhary — Software & AI Engineer",
     description:
       "Portfolio of Lovish Chaudhary — Final-year ECE student focused on Software Development, AI/ML Engineering (RAG, LangChain), and Systems Programming (C++, Python, Node.js).",
-    resumePdfUrl: "./assets/Lovish_Chaudhary_Resume.pdf", // Downloaded by the DOWNLOAD CV button
+    resumePdfUrl: "./Lovish_Chaudhary_Resume.pdf", // Downloaded by the DOWNLOAD CV button
     avatarUrl: "", // Optional: set to "./assets/avatar.jpg" to display a profile photo in the hero ring
     availabilityText: "Open to SWE & AI Roles (2027 Grad)"
   },
