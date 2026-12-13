@@ -14,7 +14,7 @@ window.PORTFOLIO_DATA = {
     pageTitle: "Lovish Chaudhary — Software & AI Engineer",
     description:
       "Portfolio of Lovish Chaudhary — Final-year ECE student focused on Software Development, AI/ML Engineering (RAG, LangChain), and Systems Programming (C++, Python, Node.js).",
-    resumePdfUrl: "", // Optional: set to "./assets/Lovish_Chaudhary_Resume.pdf" if you add a PDF file
+    resumePdfUrl: "./assets/Lovish_Chaudhary_Resume.pdf", // Downloaded by the DOWNLOAD CV button
     avatarUrl: "", // Optional: set to "./assets/avatar.jpg" to display a profile photo in the hero ring
     availabilityText: "Open to SWE & AI Roles (2027 Grad)"
   },
@@ -34,7 +34,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         name: "LinkedIn",
-        url: "www.linkedin.com/in/lovish-chaudhary-056300216",
+        url: "https://www.linkedin.com/in/lovish-chaudhary-056300216",
         icon: "linkedin"
       },
       {
@@ -44,7 +44,7 @@ window.PORTFOLIO_DATA = {
       },
       {
         name: "Phone",
-        url: "tel:+91 7838136701",
+        url: "tel:+917838136701",
         icon: "phone"
       }
     ],
@@ -186,7 +186,7 @@ window.PORTFOLIO_DATA = {
       { label: "Email", value: "clovish2004@gmail.com" },
       { label: "Degree", value: "B.Tech ECE (2023–2027)" },
       { label: "Target Roles", value: "SDE / AI Engineer / Systems" },
-      { label: "LinkedIn", value: "linkedin.com/in/lovish-chaudhary" },
+      { label: "LinkedIn", value: "linkedin.com/in/lovish-chaudhary-056300216" },
       { label: "GitHub", value: "github.com/Lovish2004" }
     ]
   },
@@ -206,7 +206,7 @@ window.PORTFOLIO_DATA = {
       stack: ["HTML5", "CSS3", "JavaScript", "HTML5 Canvas", "Web Audio API", "localStorage"],
       liveUrl: "./demos/focusflow/index.html",
       liveLabel: "Launch Live Demo",
-      githubUrl: "https://github.com/Lovish2004",
+      githubUrl: "https://github.com/Lovish2004/portfolio/tree/main/demos/focusflow",
       previewType: "focusflow"
     },
     {
@@ -222,7 +222,7 @@ window.PORTFOLIO_DATA = {
       stack: ["C++", "poll() Event Loop", "RESP Protocol", "POSIX Sockets", "Computer Networks"],
       liveUrl: "",
       liveLabel: "",
-      githubUrl: "https://github.com/Lovish2004",
+      githubUrl: "https://github.com/Lovish2004/Project_1-Redis-cpp",
       previewType: "redis"
     }
   ],
@@ -234,7 +234,7 @@ window.PORTFOLIO_DATA = {
     phone: "+91 7838136701",
     email: "clovish2004@gmail.com",
     address: "Delhi, India",
-    linkedin: "https://linkedin.com/in/lovish-chaudhary",
+    linkedin: "https://www.linkedin.com/in/lovish-chaudhary-056300216",
     github: "https://github.com/Lovish2004"
   }
 };

@@ -42,6 +42,13 @@
     showToast._timer = setTimeout(() => el.classList.add('hidden'), 2800);
   }
 
+  // Adds https:// to bare links such as "www.linkedin.com/in/..." so they don't resolve as relative paths
+  function normalizeUrl(u) {
+    const url = String(u || '').trim();
+    if (!url || /^(https?:|mailto:|tel:|\.{0,2}\/|#)/i.test(url)) return url;
+    return 'https://' + url;
+  }
+
   function getSocialIcon(name) {
     switch (name) {
       case 'github':
@@ -75,6 +82,7 @@
     // Social circles
     const socialsEl = document.getElementById('heroSocials');
     socialsEl.innerHTML = (data.hero.socials || [])
+      .map((s) => ({ ...s, url: normalizeUrl(s.url) }))
       .map(
         (s) => `
         <a
@@ -502,7 +510,7 @@
         <div class="contact-icon-tile">${getSocialIcon('linkedin')}</div>
         <div>
           <p class="contact-info-label">LinkedIn</p>
-          <a href="${esc(c.linkedin)}" target="_blank" rel="noopener noreferrer" class="contact-info-value">${esc(c.linkedin.replace(/^https?:\/\//, ''))}</a>
+          <a href="${esc(normalizeUrl(c.linkedin))}" target="_blank" rel="noopener noreferrer" class="contact-info-value">${esc(c.linkedin.replace(/^https?:\/\//, ''))}</a>
         </div>
       </div>
     `;
@@ -609,7 +617,13 @@
     const cvModal = document.getElementById('cvModal');
     function openCvModal() {
       if (data.meta.resumePdfUrl) {
-        window.open(data.meta.resumePdfUrl, '_blank', 'noopener,noreferrer');
+        const a = document.createElement('a');
+        a.href = data.meta.resumePdfUrl;
+        a.download = 'Lovish_Chaudhary_Resume.pdf';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        showToast('Downloading resume...');
         return;
       }
       renderPrintableCv();
@@ -639,7 +653,7 @@
 
       const subject = `[Portfolio Inquiry: ${topic}] ${first} ${last}${company ? ` (${company})` : ''}`;
       const body = `From: ${first} ${last} (${senderEmail})\nCompany/Role: ${company || 'N/A'}\nTopic: ${topic}\n\n${msg}`;
-      window.location.href = `mailto:${encodeURIComponent(data.contact.email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:${data.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       showToast('Opening your email client...');
     });
 

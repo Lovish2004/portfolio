@@ -9,22 +9,10 @@ A static, zero-build portfolio built for **Software Engineering** and **AI/ML** 
 
 ---
 
-## How to Publish One Permanent Link for Employers
+## Publish
 
-Push this folder to a GitHub repository named **`portfolio`** (for `https://lovish2004.github.io/portfolio/`):
-
-```powershell
-cd C:\Users\advdell\.gemini\antigravity\scratch\lovish-portfolio
-git init
-git add .
-git commit -m "Initial portfolio release"
-git branch -M main
-git remote add origin https://github.com/Lovish2004/portfolio.git
-git push -u origin main
-```
-
-Then on GitHub: **Settings → Pages → Build and deployment → Source: `Deploy from a branch` → `main` / `/ (root)`**.
-Your permanent employer link will be: **`https://lovish2004.github.io/portfolio/`**.
+Push this folder to the `main` branch of the `portfolio` repo, then on GitHub go to **Settings → Pages → Source: `Deploy from a branch` → `main` / `/ (root)`**.
+Live site: **https://lovish2004.github.io/portfolio/**
 
 ---
 
@@ -32,8 +20,7 @@ Your permanent employer link will be: **`https://lovish2004.github.io/portfolio/
 
 1. **Direct file edit:** Open `portfolio-data.js` (even directly inside GitHub.com in your browser!) and update any internship, project, skill, CGPA, or bio text, then commit to `main`.
 2. **Visual browser editor:** Open your site with `?edit=1` (or press `Ctrl+Shift+E`), edit fields visually, click **Download `portfolio-data.js`**, and replace `portfolio-data.js` in your repo.
-3. **Optional Photo & PDF Resume:**
-   - Drop your photo at `assets/avatar.jpg` and set `avatarUrl: "./assets/avatar.jpg"` in `portfolio-data.js`.
-   - Drop your resume PDF at `assets/Lovish_Chaudhary_Resume.pdf` and set `resumePdfUrl: "./assets/Lovish_Chaudhary_Resume.pdf"`.
+3. **Resume PDF:** replace `assets/Lovish_Chaudhary_Resume.pdf` (keep the same file name) and the `DOWNLOAD CV` button serves the new file.
+4. **Optional photo:** drop it at `assets/avatar.jpg` and set `avatarUrl: "./assets/avatar.jpg"` in `portfolio-data.js`.
 
 Your live URL stays **identical** every time you push an update.
