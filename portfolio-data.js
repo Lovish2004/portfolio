@@ -204,9 +204,9 @@ window.PORTFOLIO_DATA = {
         "Interactive HTML5 Canvas weekly bar chart with hover tooltips, consecutive-day streak counter, dark/light theme toggle, and localStorage persistence."
       ],
       stack: ["HTML5", "CSS3", "JavaScript", "HTML5 Canvas", "Web Audio API", "localStorage"],
-      liveUrl: "./demos/focusflow/index.html",
+      liveUrl: "./demo/focusflow/index.html",
       liveLabel: "Launch Live Demo",
-      githubUrl: "https://github.com/Lovish2004/portfolio/tree/main/demos/focusflow",
+      githubUrl: "https://github.com/Lovish2004/portfolio/tree/main/demo/focusflow",
       previewType: "focusflow"
     },
     {
